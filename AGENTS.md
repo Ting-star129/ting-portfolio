@@ -45,3 +45,7 @@ Common findings:
   handler.
 - Component defined inside a component: move it to module level.
 - File over 600 lines: move a component, hook or helper into its own file.
+
+## Portfolio architecture
+- Keep typed bilingual portfolio content and reusable presentation components in `src/components/portfolio`; the home route composes the single-page experience to keep content editable without mixing it with routing.
+- Keep the portfolio frontend-only, with explicit missing-content constants; no credentials or external paid services are required.
